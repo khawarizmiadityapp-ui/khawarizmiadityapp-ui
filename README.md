@@ -28,8 +28,9 @@
 
 Hey! I'm **Khawarizmi Aditya**, a developer focused on building web applications and Android experiences. I enjoy turning ideas and real-world workflows into products that are useful, clear, and pleasant to use.
 
-- **Web:** Responsive interfaces and full-stack applications with PHP, Laravel, JavaScript, and Tailwind CSS.
+- **Web:** Responsive interfaces, REST APIs, and full-stack applications with TypeScript, Next.js, Astro, PHP, Laravel, Python, JavaScript, and Tailwind CSS.
 - **Android:** Native app development with Kotlin and Jetpack Compose, with Flutter as another mobile toolkit I use.
+- **Game Dev:** Building 3D games and assets using Unity, C#, C++, and Blender.
 - **Mindset:** Keep learning, solve problems, and improve the details one iteration at a time.
 - **Currently building:** [Veloura](https://github.com/khawarizmiadityapp-ui/Veloura), a personal Android music player.
 
@@ -37,26 +38,33 @@ Hey! I'm **Khawarizmi Aditya**, a developer focused on building web applications
 
 ## `toolbox` — Tech Stack
 
-<p align="center"><strong>WEB DEVELOPMENT</strong></p>
+<p align="center"><strong>WEB & BACKEND</strong></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,laravel,mysql&perline=7" alt="HTML, CSS, JavaScript, Tailwind CSS, PHP, Laravel, and MySQL" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,php,laravel,py,mysql&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, PHP, Laravel, Python, and MySQL" />
+  <br />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=swagger&logoColor=white" alt="REST API" />
 </p>
 
 <p align="center"><strong>ANDROID & MOBILE</strong></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,cpp&perline=5" alt="Kotlin, Android Studio, Flutter, Dart, and C++" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart&perline=4" alt="Kotlin, Android Studio, Flutter, and Dart" />
   <br />
   <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+</p>
+
+<p align="center"><strong>GAME DEVELOPMENT</strong></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,unity,blender&perline=4" alt="C++, C#, Unity, and Blender" />
 </p>
 
 <p align="center"><strong>TOOLS & WORKFLOW</strong></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,firebase,figma,vscode&perline=5" alt="Git, GitHub, Firebase, Figma, and Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,firebase,figma,vscode,postman&perline=6" alt="Git, GitHub, Firebase, Figma, Visual Studio Code, and Postman" />
 </p>
-
 ---
 
 ## `selected.work` — Featured Projects
