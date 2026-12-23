@@ -1,90 +1,144 @@
-# print("Hello world 👋")
-
-<p align="center">
-  <img src="assets/profile.gif" width="500">
-</p>
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/yourid)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/085798125862)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rizmidicaprio_)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khawarizmiadityapp@email.com)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=190&section=header&text=Khawarizmi%20Aditya&fontSize=42&fontColor=58A6FF&fontAlignY=39&desc=WEB%20%26%20ANDROID%20DEVELOPER&descSize=15&descColor=C9D1D9&descAlignY=64&animation=fadeIn" alt="Khawarizmi Aditya — Web and Android Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&height=38&lines=Building+useful+digital+products;Crafting+Android+apps+with+Kotlin;Creating+clean+and+functional+web+experiences" alt="Animated introduction" />
+
+<br />
+
+<img src="assets/profile.gif" width="390" alt="Pixel-art character animation" />
+
+<br />
+
+<a href="https://github.com/khawarizmiadityapp-ui">
+  <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
+<a href="https://instagram.com/rizmidicaprio_">
+  <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://tiktok.com/@rizzz.kz">
+  <img src="https://img.shields.io/badge/TikTok-Follow-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+</a>
 
 </div>
 
-<br>
-
-<img src="https://count.getloli.com/get/@khawarizmiadityapp-ui?theme=gelbooru" alt="Visitor Count" />
-
-<br>
 ---
 
-## 👨‍💻 About Me
+## `whoami` — About Me
 
-Passionate about building clean and functional apps.
+Hey! I'm **Khawarizmi Aditya**, a developer focused on building web applications and Android experiences. I enjoy turning ideas and real-world workflows into products that are useful, clear, and pleasant to use.
 
-- 🌱 Always learning
-- 🚀 Always improving
-- 💻 Fullstack Developer
-- 📱 Mobile Developer
-- 🎨 UI/UX Enthusiast
+- **Web:** Responsive interfaces and full-stack applications with PHP, Laravel, JavaScript, and Tailwind CSS.
+- **Android:** Native app development with Kotlin and Jetpack Compose, with Flutter as another mobile toolkit I use.
+- **Mindset:** Keep learning, solve problems, and improve the details one iteration at a time.
+- **Currently building:** [Veloura](https://github.com/khawarizmiadityapp-ui/Veloura), a personal Android music player.
 
 ---
 
-## 🛠 Language & Tools
+## `toolbox` — Tech Stack
+
+<p align="center"><strong>WEB DEVELOPMENT</strong></p>
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,laravel,mysql&perline=7" alt="HTML, CSS, JavaScript, Tailwind CSS, PHP, Laravel, and MySQL" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,firebase,flutter,dart,android,kotlin,cpp,react,python,lua,figma,git,github,vscode,linux,docker,postgres,bootstrap,tailwind,go" />
+<p align="center"><strong>ANDROID & MOBILE</strong></p>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,cpp&perline=5" alt="Kotlin, Android Studio, Flutter, Dart, and C++" />
+  <br />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+</p>
+
+<p align="center"><strong>TOOLS & WORKFLOW</strong></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,firebase,figma,vscode&perline=5" alt="Git, GitHub, Firebase, Figma, and Visual Studio Code" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## `selected.work` — Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎧 Veloura</h3>
+      <p>A personal Android music player with a Liquid Glassroom interface, background playback, playlists, lyrics, offline features, and on-device listening insights.</p>
+      <p><sub>Kotlin · Jetpack Compose · Media3 · SQLite</sub></p>
+      <a href="https://github.com/khawarizmiadityapp-ui/Veloura">Explore repository ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://veloura-rizmigrup.vercel.app">Project site ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧺 Bening Laundry</h3>
+      <p>A laundry operations and management system covering order workflows, role-based dashboards, production tracking, inventory, and financial reports.</p>
+      <p><sub>PHP · Laravel · MySQL</sub></p>
+      <a href="https://github.com/khawarizmiadityapp-ui/LAUNDRY-HOTEL-SMKN-1-CIAMIS">Explore repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 PT Nusantara ERP</h3>
+      <p>A business management and warehouse system with inventory, supplier and customer data, purchasing, sales, and dashboard analytics.</p>
+      <p><sub>PHP · Laravel · Tailwind CSS · Chart.js</sub></p>
+      <a href="https://github.com/khawarizmiadityapp-ui/Web-PT-Buku">Explore repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☕ Cafe Self-Ordering</h3>
+      <p>A web-based cafe ordering workflow with QR table ordering, an admin portal, cashier/POS features, and a kitchen display system.</p>
+      <p><sub>PHP · Laravel · Blade · Tailwind CSS</sub></p>
+      <a href="https://github.com/khawarizmiadityapp-ui/Cafe-Self-Ordering">Explore repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## `github.stats()` — Development Activity
 
 <p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=khawarizmiadityapp-ui&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khawarizmiadityapp-ui&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Most used programming languages" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact" />
-
+<p align="center">
+  <img width="72%" src="./profile/streak.svg" alt="GitHub contribution streak — updated automatically with GitHub Actions" />
 </p>
 
 ---
 
-## 🔥 Streak Stats
+## `activity.graph` — Contribution History
 
 <p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=khawarizmiadityapp-ui&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME" />
+### Contribution Snake
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khawarizmiadityapp-ui/khawarizmiadityapp-ui/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/khawarizmiadityapp-ui/khawarizmiadityapp-ui/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake following the GitHub contribution grid" src="https://raw.githubusercontent.com/khawarizmiadityapp-ui/khawarizmiadityapp-ui/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+## `achievements` — GitHub Highlights
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia" />
-
+  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=khawarizmiadityapp-ui&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
 </p>
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME" />
-
-</p>
-
----
-
-## 👀 Visitors
-
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue)
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=khawarizmiadityapp-ui&style=flat&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
+  <br /><br />
+  <sub>Building, learning, and shipping — one commit at a time.</sub>
+  <br /><br />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:0D1117&height=90&section=footer" alt="" />
+</div>
